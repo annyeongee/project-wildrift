@@ -1,5 +1,5 @@
 ###### Other Language
-[English](https://github.com/dkssud-dus/webRedesign-WildRift/blob/main/README_en.md) | [한국어](https://github.com/dkssud-dus/webRedesign-WildRift/blob/main/README.md) | [日本語](https://github.com/dkssud-dus/webRedesign-WildRift/blob/main/README_ja.md)
+[English](https://github.com/annyeongee/project-wildrift/blob/main/README_en.md) | [한국어](https://github.com/annyeongee/project-wildrift/blob/main/README.md) | [日本語](https://github.com/annyeongee/project-wildrift/blob/main/README_ja.md)
 
 <br/><br/><br/>
 
@@ -14,10 +14,10 @@
 <br/><br/><br/>
 
 ## Link
-- 바로가기 (Web-site): https://dkssud-dus.github.io/webRedesign-WildRift/
-- 기획서 (Figma Slide): https://www.figma.com/deck/CMCSS23yKzPgwZ0JdnJOAk/-webRedesign--Wild-Rift--Project-Brief-?node-id=3-42&t=x0k2ji74IdbRiXPo-1
+- 바로가기 (Web-site): https://annyeongee.github.io/project-wildrift/
+- 기획서 (Figma Slide): https://www.figma.com/deck/CMCSS23yKzPgwZ0JdnJOAk
   - 해당 기획서는 팀 프로젝트를 바탕으로 **김채연, Kim Chae Yeon** 이 개인적으로 정리한 것입니다.
-- 디자인 시안 (Figma): https://www.figma.com/design/K2NZgSBC0pxUIwae6TqgY5/-webRedesign--Wild-Rift--Design-Brief-?node-id=2-2&t=LKJLEQE10b5StP40-1
+- 디자인 시안 (Figma): https://www.figma.com/design/K2NZgSBC0pxUIwae6TqgY5/project-wildrift?m=auto&t=y4JyuIv1TENEOeXH-1
 
 <br/>
 
@@ -183,7 +183,7 @@
 
 <br/>
 
-### [Main Page](https://dkssud-dus.github.io/webRedesign-WildRift/)
+### [Main Page](https://annyeongee.github.io/project-wildrift/)
 
 <details>
   <summary>Click to expand</summary>
@@ -386,7 +386,7 @@
 
 <br/>
 
-### [Sub Page: Notice List](https://dkssud-dus.github.io/webRedesign-WildRift/pages/notice.html)
+### [Sub Page: Notice List](https://annyeongee.github.io/project-wildrift/pages/notice.html)
 
 <details>
   <summary>Click to expand</summary>
@@ -414,7 +414,7 @@
 
 <br/>
 
-### Sub Page: Notice Detail([Text](https://dkssud-dus.github.io/webRedesign-WildRift/pages/notice-sub-text.html) / [Video](https://dkssud-dus.github.io/webRedesign-WildRift/pages/notice-sub-video.html))
+### Sub Page: Notice Detail([Text](https://annyeongee.github.io/project-wildrift/pages/notice-sub-text.html) / [Video](https://annyeongee.github.io/project-wildrift/pages/notice-sub-video.html))
 
 <details>
   <summary>Click to expand</summary>
@@ -443,7 +443,7 @@
 
 <br/>
 
-### [Sub Page: Monster List](https://dkssud-dus.github.io/webRedesign-WildRift/pages/monster-list.html)
+### [Sub Page: Monster List](https://annyeongee.github.io/project-wildrift/pages/monster-list.html)
 
 <details>
   <summary>Click to expand</summary>
@@ -474,7 +474,7 @@
 
 <br/>
 
-### [Sub Page: Monster Detail](https://dkssud-dus.github.io/webRedesign-WildRift/pages/monster-epic01.html)
+### [Sub Page: Monster Detail](https://annyeongee.github.io/project-wildrift/pages/monster-epic01.html)
 
 <details>
   <summary>Click to expand</summary>
@@ -506,7 +506,7 @@
 
 <br/>
 
-### [Sub Page: Character Detail](https://dkssud-dus.github.io/webRedesign-WildRift/pages/character.html)
+### [Sub Page: Character Detail](https://annyeongee.github.io/project-wildrift/pages/character.html)
 
 <details>
   <summary>Click to expand</summary>
@@ -536,7 +536,7 @@
 
 <br/>
 
-### [Sub Page: Skin List](https://dkssud-dus.github.io/webRedesign-WildRift/pages/skinCharacterSelection.html)
+### [Sub Page: Skin List](https://annyeongee.github.io/project-wildrift/pages/skinCharacterSelection.html)
 
 <details>
   <summary>Click to expand</summary>
@@ -585,7 +585,7 @@
 <br/>
 
 ## Contact
-- GitHub: https://github.com/dkssud-dus
+- GitHub: https://github.com/annyeongee
 - Email: annyeong.dev@gmail.com
 - LinkedIn: https://www.linkedin.com/in/annyeongee/
 
