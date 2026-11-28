@@ -586,8 +586,8 @@
 
 ## Contact
 - GitHub: https://github.com/dkssud-dus
-- Email: chae3929@gmail.com
-- LinkedIn: https://www.linkedin.com/in/dkssud-chaeyeon/
+- Email: annyeong.dev@gmail.com
+- LinkedIn: https://www.linkedin.com/in/annyeongee/
 
 
 <br/><br/><br/>
